@@ -1,0 +1,15 @@
+public class Main{
+public static void main (String[]args){
+ int sum = 0;
+ for(int j =1; j<15;j++){
+     sum = sum + j;
+   }
+   System.out.println("The sum of first 15 natural number is" +sum);                    
+    }
+}
+
+OUTPUT:
+
+The sum of first 15 natural number is105
+
+=== Code Execution Successful ===
